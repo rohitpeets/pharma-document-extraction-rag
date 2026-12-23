@@ -1,6 +1,6 @@
 # pharma-document-extraction-rag
 
-Notebooks from my Pharma externship (via Extern) on getting text out of pharmaceutical PDFs and making it searchable with retrieval-augmented generation (RAG).
+Notebooks from my externship with a pharmaceutical client (via Extern) on getting text out of pharmaceutical PDFs and making it searchable with retrieval-augmented generation (RAG).
 
 The work is split into two parts:
 
